@@ -1,0 +1,26 @@
+.box {
+  border-radius: 8px;
+  border: 2px solid black;
+}
+
+.make-box(@color, @size) {
+  background: @color;
+  width: @size;
+  height: @size;
+}
+
+.red {
+  .make-box(@box-red, 100px);
+}
+
+.blue {
+  .make-box(@box-blue, 200px);
+}
+
+.green {
+  .make-box(@box-green, 250px);
+}
+
+.purple {
+  .make-box(@box-purple, 50px);
+}
